@@ -50,13 +50,13 @@
     "@angular/build": "22.2.2",
     "@angular/cli": "22.1.8",
     "@angular/compiler-cli": "22.1.7",
-    "@capacitor/cli": "8.5.2",
+    "@capacitor/cli": "8.7.2",
     "@eslint/js": "^10.0.1",
     "@firebase/rules-unit-testing": "5.0.2",
     "@types/qrcode": "1.5.5",
     "angular-eslint": "22.5.0",
     "eslint": "10.11.0",
-    "firebase-tools": "15.30.2",
+    "firebase-tools": "16.0.1",
     "typescript": "6.0.3",
     "typescript-eslint": "8.70.0"
   }
